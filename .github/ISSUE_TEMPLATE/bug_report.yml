@@ -1,0 +1,51 @@
+name: Bug report
+description: Report a reproducible defect in MetalBoost.
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping improve MetalBoost. Do not include private data.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: reproducer
+    attributes:
+      label: Minimal reproducer
+      description: Include executable Python and the full error output.
+      render: python
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Hardware
+      placeholder: Apple M4 Pro, 16 GPU cores
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: macOS 26.5, Python 3.13, MetalBoost commit SHA
+    validations:
+      required: true
+  - type: dropdown
+    id: backend
+    attributes:
+      label: Backend
+      options:
+        - metal
+        - cpu
+        - both
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context

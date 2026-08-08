@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use MetalBoost in research, please cite this software."
+title: "MetalBoost: histogram gradient boosting on Apple Silicon"
+type: software
+authors:
+  - family-names: "Kohli"
+    given-names: "Ikjyot Singh"
+repository-code: "https://github.com/drikjyotsingh/xgboostmetal"
+url: "https://github.com/drikjyotsingh/xgboostmetal"
+license: "Apache-2.0"
+version: 0.1.0
+date-released: 2026-08-08

@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "metalboost"
+version = "0.1.0"
+description = "XGBoost-style histogram gradient boosting on Apple Silicon GPUs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26"]
+authors = [
+  {name = "Ikjyot Singh Kohli", email = "ikjyotsingh.kohli@intelligentmachinescorp.com"},
+]
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+keywords = ["xgboost", "metal", "apple-silicon", "gpu", "gradient-boosting"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Operating System :: MacOS :: MacOS X",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+dev = ["build>=1.2", "pytest>=8"]
+
+[project.urls]
+Homepage = "https://github.com/drikjyotsingh/xgboostmetal"
+Documentation = "https://github.com/drikjyotsingh/xgboostmetal#readme"
+Issues = "https://github.com/drikjyotsingh/xgboostmetal/issues"
+Source = "https://github.com/drikjyotsingh/xgboostmetal"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["metalboost*"]
+
+[tool.setuptools.package-data]
+metalboost = ["native/*.mm"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

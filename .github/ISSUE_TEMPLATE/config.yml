@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and ideas
+    url: https://github.com/drikjyotsingh/xgboostmetal/discussions
+    about: Use Discussions for usage questions and early design ideas.
+  - name: Private security report
+    url: https://github.com/drikjyotsingh/xgboostmetal/security/advisories/new
+    about: Report suspected vulnerabilities privately.
