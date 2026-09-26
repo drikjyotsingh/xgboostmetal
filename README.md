@@ -142,6 +142,13 @@ pytest -q
 Before migrating a production model, replay and forward-validate the different
 quantile sketch and floating-point reduction order against the existing model.
 
+## Learn Create ML
+
+The [Create ML examples](CreateML-Examples/README.md) are a small, runnable
+introduction to Apple's native training framework. They compare the main
+tabular classification and regression algorithms, demonstrate collaborative
+recommendation, and use real CSV datasets with clear licensing.
+
 MetalBoost was created and is maintained by **Ikjyot Singh Kohli**. It is an
 independent project and is not affiliated with or endorsed by the XGBoost
 project or the DMLC.
